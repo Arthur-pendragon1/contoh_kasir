@@ -164,7 +164,7 @@ Aplikasi ini adalah **DEMO untuk pembelajaran**. Untuk penggunaan bisnis real-wo
 ## 📞 Support
 
 Jika ada pertanyaan atau bug, buat issue di repository ini atau hubungi via:
-- Email: support@rifqimita.com
+- Email:  rifqirifky2@gmail.com
 - GitHub Issues: [kasir-web/issues](https://github.com/yourusername/kasir-web/issues)
 
 ---
