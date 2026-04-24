@@ -165,7 +165,7 @@ Aplikasi ini adalah **DEMO untuk pembelajaran**. Untuk penggunaan bisnis real-wo
 
 Jika ada pertanyaan atau bug, buat issue di repository ini atau hubungi via:
 - Email:  rifqirifky2@gmail.com
-- GitHub Issues: [kasir-web/issues](https://github.com/yourusername/kasir-web/issues)
+- GitHub Issues: [kasir-web/issues]([https://github.com/yourusername/kasir-web/issues](https://github.com/Arthur-pendragon1))
 
 ---
 
