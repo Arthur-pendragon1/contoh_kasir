@@ -1,0 +1,120 @@
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+# Production builds
+dist/
+build/
+*.min.js
+*.min.css
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+logs
+*.log
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage/
+.nyc_output/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.temp
+
+# Backup files
+*.bak
+*.backup
+
+# Web application specific
+# Local storage data (if any)
+localStorage/
+sessionStorage/
+
+# Browser cache
+.cache/
+
+# Screenshots or test images
+screenshots/
+test-images/
+
+# Documentation builds
+docs/_build/
+docs/build/
+
+# GitHub Pages
+.github/
+
+# Local development
+dev/
+development/
+
+# Database files (if any)
+*.db
+*.sqlite
+*.sqlite3
+
+# Configuration files that might contain sensitive data
+config/local.json
+config/development.json
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# API keys (if accidentally created)
+*apikeys*
+*secret*
+*credentials*
+
+# User uploads (if any)
+uploads/
+temp-uploads/
+
+# Cache
+.cache/
+.eslintcache
+
+# Miscellaneous
+.grunt/
+.vuepress/dist/
+.serverless/
+.fusebox/
+.dynamodb/
+.tern-port

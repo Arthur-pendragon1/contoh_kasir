@@ -1,0 +1,43 @@
+{
+  "name": "kasir-web",
+  "version": "1.0.0",
+  "description": "Aplikasi Point of Sale (POS) berbasis web dengan fitur lengkap",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server . -p 3000",
+    "dev": "npx http-server . -p 3000 -o",
+    "build": "echo 'No build step required for static web app'",
+    "test": "echo 'No tests specified'",
+    "lint": "echo 'No linting configured'"
+  },
+  "keywords": [
+    "pos",
+    "kasir",
+    "point-of-sale",
+    "web-app",
+    "javascript",
+    "html",
+    "css"
+  ],
+  "author": "Rifqi-Mita",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/username/kasir-web.git"
+  },
+  "bugs": {
+    "url": "https://github.com/username/kasir-web/issues"
+  },
+  "homepage": "https://github.com/username/kasir-web#readme",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "browserslist": [
+    "last 2 versions",
+    "> 1%",
+    "not ie 11"
+  ]
+}
